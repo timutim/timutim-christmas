@@ -12,11 +12,11 @@
   <meta name="description" content="一封来自冬夜的星光来信，留下一份寄语，点亮属于我们的圣诞树" />
   <meta itemprop="name" content="冬日来信 · Merry Christmas" />
   <meta itemprop="description" content="一封来自冬夜的星光来信，留下一份寄语，点亮属于我们的圣诞树" />
-  <meta itemprop="image" content="https://timutim.github.io/timutim-christmas/share-cover.png" />
+  <meta itemprop="image" content="https://timutim-christmas.netlify.app/share-cover.png" />
   <meta property="og:title" content="冬日来信 · Merry Christmas" />
   <meta property="og:description" content="一封来自冬夜的星光来信，留下一份寄语，点亮属于我们的圣诞树" />
-  <meta property="og:image" content="https://timutim.github.io/timutim-christmas/share-cover.png" />
-  <meta property="og:url" content="https://timutim.github.io/timutim-christmas/" />
+  <meta property="og:image" content="https://timutim-christmas.netlify.app/share-cover.png" />
+  <meta property="og:url" content="https://timutim-christmas.netlify.app/" />
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/png" href="share-cover.png" />
   <link rel="apple-touch-icon" href="share-cover.png" />
@@ -391,6 +391,7 @@
     .gesture-pill-state {
       font-size: 10px; font-weight: 500; padding: 3px 8px; border-radius: 999px;
       background: rgba(255, 255, 255, 0.1); color: rgba(255, 255, 255, 0.72);
+      white-space: nowrap; flex-shrink: 0;
       transition: background 0.25s ease, color 0.25s ease;
     }
     .gesture-box.is-active .gesture-pill-state {
@@ -418,16 +419,16 @@
       .top-bar { top: max(12px, env(safe-area-inset-top, 12px)); left: 12px; right: 12px; }
       .brand-title { font-size: 10px; padding: 6px 11px; letter-spacing: 0.14em; }
       .countdown-pill { font-size: 11px; padding: 6px 11px; }
-      .gesture-box { width: 138px; padding: 8px 10px; border-radius: 15px; gap: 6px; }
+      .gesture-box { width: auto; min-width: 152px; padding: 8px 11px; border-radius: 15px; gap: 6px; }
       .gesture-header { padding-bottom: 0; border-bottom: none; }
       .gesture-legend { display: none; }
       .cam-wrap { height: 80px; }
       .hero-caption { left: 16px; right: 16px; bottom: max(76px, calc(env(safe-area-inset-bottom, 14px) + 64px)); }
-      .hero-caption h1 { font-size: clamp(30px, 8.5vw, 44px); }
-      .hero-caption p { font-size: 11px; margin-top: 6px; }
+      .hero-caption h1 { font-size: clamp(28px, 8.2vw, 42px); }
+      .hero-caption p { font-size: 11px; margin-top: 5px; }
       .dock { padding: 4px; gap: 2px; max-width: 96vw; bottom: max(14px, env(safe-area-inset-bottom, 14px)); }
-      .dock-btn { height: 34px; padding: 0 10px; font-size: 11.5px; gap: 4px; }
-      .dock-btn svg { width: 13px; height: 13px; }
+      .dock-btn { height: 34px; padding: 0 9.5px; font-size: 11px; gap: 4px; }
+      .dock-btn svg { width: 12.5px; height: 12.5px; }
       .env-greeting { bottom: 15px; left: 16px; font-size: 10px; line-height: 1.7; max-width: 52%; }
       .env-signoff { bottom: 13px; right: 16px; gap: 4px; }
       .env-signoff .name { font-size: 22px; }
